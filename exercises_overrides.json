@@ -1,0 +1,659 @@
+{
+ "exercises": {
+  "wger:615": {
+   "popular": true,
+   "names": {
+    "fr": "Squat arrière à la barre",
+    "es": "Sentadilla trasera con barra"
+   },
+   "force": true,
+   "legacyKey": "exoBackSquat"
+  },
+  "wger:1312": {
+   "popular": true,
+   "names": {
+    "fr": "Squat au poids du corps",
+    "es": "Sentadilla con peso corporal"
+   },
+   "force": true,
+   "legacyKey": "exoAirSquats"
+  },
+  "wger:614": {
+   "popular": true,
+   "names": {
+    "fr": "Squats sautés",
+    "es": "Sentadillas con salto"
+   },
+   "legacyKey": "exoJumpSquats"
+  },
+  "wger:1408": {
+   "popular": true
+  },
+  "wger:984": {
+   "popular": true,
+   "names": {
+    "es": "Zancadas"
+   },
+   "force": true,
+   "legacyKey": "exoLunges"
+  },
+  "wger:999": {
+   "popular": true
+  },
+  "wger:1706": {
+   "popular": true
+  },
+  "wger:205": {
+   "popular": true,
+   "names": {
+    "fr": "Fentes aux haltères"
+   },
+   "legacyKey": "exoDbLunges"
+  },
+  "wger:206": {
+   "popular": true
+  },
+  "wger:46": {
+   "popular": true
+  },
+  "wger:257": {
+   "popular": true,
+   "names": {
+    "fr": "Squat avant"
+   },
+   "legacyKey": "exoFrontSquat"
+  },
+  "wger:203": {
+   "popular": true,
+   "legacyKey": "exoGobletSquatDb"
+  },
+  "wger:73": {
+   "popular": true,
+   "legacyKey": "exoBenchPress"
+  },
+  "wger:75": {
+   "popular": true,
+   "legacyKey": "exoDbPress"
+  },
+  "wger:537": {
+   "popular": true,
+   "legacyKey": "exoDbInclinePress"
+  },
+  "wger:538": {
+   "popular": true,
+   "names": {
+    "fr": "Développé incliné à la barre"
+   },
+   "legacyKey": "exoInclineBenchPress"
+  },
+  "wger:186": {
+   "popular": true
+  },
+  "wger:185": {
+   "popular": true
+  },
+  "wger:2669": {
+   "popular": true,
+   "names": {
+    "fr": "Rowing buste penché aux haltères",
+    "es": "Remo inclinado con mancuernas"
+   },
+   "legacyKey": "exoDbRow"
+  },
+  "wger:184": {
+   "popular": true,
+   "legacyKey": "exoDeadlift"
+  },
+  "wger:507": {
+   "popular": true,
+   "names": {
+    "fr": "Soulevé de terre roumain"
+   },
+   "legacyKey": "exoRdl"
+  },
+  "wger:630": {
+   "popular": true
+  },
+  "wger:1700": {
+   "popular": true,
+   "legacyKey": "exoRomanianDeadlift"
+  },
+  "wger:1652": {
+   "popular": true,
+   "legacyKey": "exoDbRdl"
+  },
+  "wger:1388": {
+   "popular": true
+  },
+  "wger:475": {
+   "popular": true,
+   "legacyKey": "exoPullUpsPronated"
+  },
+  "wger:152": {
+   "popular": true,
+   "legacyKey": "exoPullUpsSupinated"
+  },
+  "wger:1292": {
+   "popular": true,
+   "names": {
+    "fr": "Tractions en supination",
+    "es": "Dominadas con agarre supino"
+   },
+   "legacyKey": "exoChinUpsBiceps"
+  },
+  "wger:1929": {
+   "popular": true
+  },
+  "wger:1695": {
+   "popular": true
+  },
+  "wger:1696": {
+   "popular": true
+  },
+  "wger:386": {
+   "popular": true,
+   "legacyKey": "exoDiamondPushUps"
+  },
+  "wger:1551": {
+   "popular": true,
+   "names": {
+    "fr": "Pompes",
+    "es": "Flexiones"
+   },
+   "force": true,
+   "legacyKey": "exoPushUps"
+  },
+  "wger:1112": {
+   "popular": true,
+   "legacyKey": "exoDeclinePushUps"
+  },
+  "wger:1111": {
+   "popular": true
+  },
+  "wger:454": {
+   "popular": true,
+   "legacyKey": "exoPikePushUps"
+  },
+  "wger:282": {
+   "popular": true
+  },
+  "wger:1554": {
+   "popular": true
+  },
+  "wger:1964": {
+   "popular": true
+  },
+  "wger:1218": {
+   "popular": true
+  },
+  "wger:1902": {
+   "popular": true
+  },
+  "wger:1293": {
+   "popular": true,
+   "names": {
+    "fr": "Pompe à un bras",
+    "es": "Flexión a un brazo"
+   }
+  },
+  "wger:194": {
+   "popular": true
+  },
+  "wger:197": {
+   "popular": true,
+   "legacyKey": "exoBenchDips"
+  },
+  "wger:1774": {
+   "popular": true
+  },
+  "wger:458": {
+   "popular": true,
+   "legacyKey": "exoPlank"
+  },
+  "wger:580": {
+   "popular": true
+  },
+  "wger:1019": {
+   "popular": true,
+   "legacyKey": "exoSidePlankR"
+  },
+  "wger:1001": {
+   "popular": true
+  },
+  "wger:297": {
+   "popular": true,
+   "legacyKey": "exoHollowHold"
+  },
+  "wger:178": {
+   "popular": true,
+   "legacyKey": "exoDeadBug"
+  },
+  "wger:1572": {
+   "popular": true
+  },
+  "wger:636": {
+   "popular": true,
+   "legacyKey": "exoFloorSuperman"
+  },
+  "wger:1193": {
+   "popular": true
+  },
+  "wger:1194": {
+   "popular": true,
+   "legacyKey": "exoBandPallofPress"
+  },
+  "wger:1573": {
+   "popular": true
+  },
+  "wger:167": {
+   "popular": true,
+   "legacyKey": "exoCrunch"
+  },
+  "wger:1412": {
+   "popular": true
+  },
+  "wger:1772": {
+   "popular": true,
+   "legacyKey": "exoReverseCrunch"
+  },
+  "wger:591": {
+   "popular": true
+  },
+  "wger:283": {
+   "popular": true,
+   "names": {
+    "fr": "Relevé de jambes suspendu"
+   },
+   "legacyKey": "exoHangingLegRaises"
+  },
+  "wger:1529": {
+   "popular": true,
+   "legacyKey": "exoToesToBarAdvanced"
+  },
+  "wger:376": {
+   "popular": true
+  },
+  "wger:235": {
+   "popular": true
+  },
+  "wger:2689": {
+   "popular": true,
+   "names": {
+    "fr": "Relevé en V",
+    "es": "Abdominales en V"
+   }
+  },
+  "wger:1852": {
+   "popular": true
+  },
+  "wger:132": {
+   "popular": true,
+   "legacyKey": "exoBurpees"
+  },
+  "wger:996": {
+   "popular": true,
+   "legacyKey": "exoMountainClimbers"
+  },
+  "wger:320": {
+   "popular": true,
+   "legacyKey": "exoJumpingJacks"
+  },
+  "wger:983": {
+   "popular": true,
+   "legacyKey": "exoHighKnees"
+  },
+  "wger:993": {
+   "popular": true,
+   "legacyKey": "exoJumpRope"
+  },
+  "wger:83": {
+   "popular": true,
+   "legacyKey": "exoBarbellRow"
+  },
+  "wger:448": {
+   "popular": true
+  },
+  "wger:1117": {
+   "popular": true
+  },
+  "wger:1725": {
+   "popular": true
+  },
+  "wger:513": {
+   "popular": true
+  },
+  "wger:1198": {
+   "popular": true,
+   "legacyKey": "exoInvertedRowTable"
+  },
+  "wger:1637": {
+   "popular": true
+  },
+  "wger:355": {
+   "popular": true
+  },
+  "wger:723": {
+   "popular": true
+  },
+  "wger:684": {
+   "popular": true
+  },
+  "wger:566": {
+   "popular": true
+  },
+  "wger:567": {
+   "popular": true
+  },
+  "wger:1893": {
+   "popular": true,
+   "legacyKey": "exoOverheadPressBar"
+  },
+  "wger:348": {
+   "popular": true,
+   "legacyKey": "exoDbLateralRaises"
+  },
+  "wger:256": {
+   "popular": true
+  },
+  "wger:82": {
+   "popular": true
+  },
+  "wger:222": {
+   "popular": true
+  },
+  "wger:20": {
+   "popular": true,
+   "names": {
+    "fr": "Développé Arnold"
+   }
+  },
+  "wger:478": {
+   "popular": true,
+   "legacyKey": "exoPushPressBar"
+  },
+  "wger:570": {
+   "popular": true
+  },
+  "wger:694": {
+   "popular": true
+  },
+  "wger:1380": {
+   "popular": true,
+   "legacyKey": "exoBandPullApart"
+  },
+  "wger:1732": {
+   "popular": true,
+   "legacyKey": "exoBandFacePull"
+  },
+  "wger:1931": {
+   "popular": true,
+   "legacyKey": "exoDbCurl"
+  },
+  "wger:91": {
+   "popular": true,
+   "legacyKey": "exoBarbellCurl"
+  },
+  "wger:272": {
+   "popular": true,
+   "legacyKey": "exoHammerCurl"
+  },
+  "wger:465": {
+   "popular": true
+  },
+  "wger:805": {
+   "popular": true
+  },
+  "wger:1519": {
+   "popular": true
+  },
+  "wger:245": {
+   "popular": true
+  },
+  "wger:655": {
+   "popular": true,
+   "legacyKey": "exoDbTricepsKickback"
+  },
+  "wger:76": {
+   "popular": true,
+   "legacyKey": "exoCloseGripBenchPress"
+  },
+  "wger:1228": {
+   "popular": true
+  },
+  "wger:202": {
+   "popular": true
+  },
+  "wger:238": {
+   "popular": true,
+   "legacyKey": "exoDbFlyes"
+  },
+  "wger:308": {
+   "popular": true
+  },
+  "wger:323": {
+   "popular": true
+  },
+  "wger:135": {
+   "popular": true
+  },
+  "wger:129": {
+   "popular": true
+  },
+  "wger:1084": {
+   "popular": true
+  },
+  "wger:371": {
+   "popular": true
+  },
+  "wger:369": {
+   "popular": true
+  },
+  "wger:364": {
+   "popular": true
+  },
+  "wger:365": {
+   "popular": true
+  },
+  "wger:622": {
+   "popular": true,
+   "legacyKey": "exoStandingCalfRaises"
+  },
+  "wger:590": {
+   "popular": true
+  },
+  "wger:294": {
+   "popular": true
+  },
+  "wger:265": {
+   "popular": true
+  },
+  "wger:981": {
+   "popular": true
+  },
+  "wger:1407": {
+   "popular": true
+  },
+  "wger:456": {
+   "popular": true
+  },
+  "wger:632": {
+   "popular": true
+  },
+  "wger:1392": {
+   "popular": true,
+   "legacyKey": "exoGoodMorning"
+  },
+  "wger:1523": {
+   "popular": true
+  },
+  "wger:301": {
+   "popular": true
+  },
+  "wger:910": {
+   "popular": true
+  },
+  "wger:1414": {
+   "popular": true
+  },
+  "wger:1747": {
+   "popular": true
+  },
+  "wger:960": {
+   "popular": true,
+   "legacyKey": "exoKbSwing"
+  },
+  "wger:331": {
+   "popular": true
+  },
+  "wger:1003": {
+   "popular": true
+  },
+  "wger:1901": {
+   "popular": true
+  },
+  "wger:599": {
+   "popular": true
+  },
+  "wger:650": {
+   "popular": true,
+   "legacyKey": "exoThrustersBar"
+  },
+  "wger:1684": {
+   "popular": true,
+   "legacyKey": "exoThrustersDb"
+  },
+  "wger:1642": {
+   "popular": true
+  },
+  "wger:1370": {
+   "popular": true,
+   "names": {
+    "fr": "Soulevé de terre aux haltères",
+    "es": "Peso muerto con mancuernas"
+   }
+  },
+  "wger:1366": {
+   "popular": true,
+   "names": {
+    "fr": "Split squat aux haltères",
+    "es": "Sentadilla dividida con mancuernas"
+   }
+  },
+  "wger:1640": {
+   "popular": true
+  },
+  "wger:1734": {
+   "popular": true,
+   "legacyKey": "exoKbLunge"
+  },
+  "wger:527": {
+   "popular": true,
+   "names": {
+    "fr": "Course à pied",
+    "es": "Carrera"
+   }
+  },
+  "wger:319": {
+   "popular": true,
+   "names": {
+    "fr": "Jogging",
+    "es": "Trote"
+   }
+  },
+  "wger:530": {
+   "popular": true,
+   "names": {
+    "fr": "Course sur tapis roulant"
+   }
+  },
+  "wger:529": {
+   "popular": true,
+   "names": {
+    "fr": "Course fractionnée",
+    "es": "Carrera por intervalos"
+   },
+   "legacyKey": "exoTreadmillIntervals"
+  },
+  "wger:624": {
+   "popular": true,
+   "names": {
+    "fr": "Vélo d'appartement",
+    "es": "Bicicleta estática"
+   }
+  },
+  "wger:177": {
+   "popular": true
+  },
+  "wger:1093": {
+   "popular": true,
+   "names": {
+    "fr": "Rameur",
+    "es": "Máquina de remo"
+   },
+   "legacyKey": "exoRower"
+  },
+  "wger:962": {
+   "popular": true
+  },
+  "wger:1548": {
+   "popular": true
+  },
+  "wger:1615": {
+   "popular": true
+  },
+  "wger:1524": {
+   "popular": true
+  },
+  "wger:1373": {
+   "popular": true,
+   "names": {
+    "fr": "Sauts sur box",
+    "es": "Saltos al cajón"
+   }
+  },
+  "wger:595": {
+   "popular": true
+  },
+  "wger:1104": {
+   "popular": true,
+   "names": {
+    "fr": "Marche",
+    "es": "Caminar"
+   }
+  },
+  "wger:2747": {
+   "popular": true,
+   "names": {
+    "fr": "Grimper à la corde",
+    "es": "Trepa de cuerda"
+   }
+  },
+  "wger:1116": {
+   "popular": true,
+   "names": {
+    "fr": "Marche du fermier",
+    "es": "Paseo del granjero"
+   }
+  },
+  "wger:1102": {
+   "popular": true,
+   "names": {
+    "fr": "Fentes arrière alternées",
+    "es": "Zancadas hacia atrás alternas"
+   },
+   "legacyKey": "exoLungesAlt"
+  },
+  "wger:2635": {
+   "popular": true,
+   "names": {
+    "fr": "Rowing assis avec élastique",
+    "es": "Remo sentado con banda"
+   },
+   "legacyKey": "exoBandRows"
+  },
+  "wger:81": {
+   "popular": true,
+   "legacyKey": "exoDbRowSingleArm"
+  }
+ }
+}
